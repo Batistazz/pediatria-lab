@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="darkreader-lock">
+<title>Questões de Prova · Batistaz</title>
+<meta name="description" content="Questões de provas do internato de pediatria, com gabarito e ligação ao caderno de cada tema.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -47 40 55'%3E%3Cpath d='M0 0V-39M0 -39L-4 -44M0 -39L4 -44M0 -21L-17 -37L-11 -43M0 -21L17 -37L11 -43M0 -20L-17 -7L0 5L17 -7Z' fill='none' stroke='%233A2E22' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css?v=20261201q">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./">
+    <svg viewBox="-20 -47 40 55" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0V-39M0 -39L-4 -44M0 -39L4 -44M0 -21L-17 -37L-11 -43M0 -21L17 -37L11 -43M0 -20L-17 -7L0 5L17 -7Z"/></svg>
+    <span><b>Batistaz</b><small>Resumos de Pediatria</small></span>
+  </a>
+  <nav class="nav-topo"><a href="./">Resumos</a><a href="questoes.html" aria-current="page">Questões</a><a href="prescricoes.html">Prescrições</a></nav>
+</header>
+
+<main>
+  <section class="abertura">
+    <span class="rotulo">Provas do internato</span>
+    <h1>Questões de Prova</h1>
+    <p>Escolha a alternativa: o gabarito aparece na hora, com o caderno do tema para revisar.</p>
+    <div class="filete"></div>
+  </section>
+
+  <div class="barra-q">
+    <div class="filtros-q" id="filtros" role="group" aria-label="Filtrar por tema"></div>
+    <div class="placar-q">
+      <span id="placar">0 de 0 respondidas</span>
+      <label class="check-q"><input type="checkbox" id="so-erradas"> só as que errei</label>
+      <button class="ajustar" id="embaralhar" type="button">Embaralhar</button>
+      <button class="ajustar" id="zerar" type="button">Recomeçar</button>
+    </div>
+  </div>
+
+  <ol class="lista-q" id="lista"></ol>
+  <noscript><p class="carregando">Ative o JavaScript para ver as questões.</p></noscript>
+</main>
+
+<footer class="rodape">
+  <p>Questões de provas anteriores, sem identificação de instituição ou docente. Gabarito oficial da prova; divergências com a diretriz vêm sinalizadas.</p>
+</footer>
+<script src="assets/dados.js?v=20261019a"></script>
+<script src="assets/questoes-dados.js?v=20261201a"></script>
+<script src="assets/questoes.js?v=20261201a"></script>
+</body>
+</html>
