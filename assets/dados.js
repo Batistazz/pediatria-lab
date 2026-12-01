@@ -36,7 +36,7 @@ window.TEMAS = [
   {
     id: "asma", titulo: "Asma na Criança", sub: "Do controle à crise",
     fontes: "PCDT de Asma (MS, 2026) · ASBAI/SBP exacerbação 2021 · GINA 2026 · SBP nota técnica 2023",
-    atualizado: "2026-10-20",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/asma/capa.jpg",
       caderno: { href: "resumos/asma/caderno.pdf", paginas: 16 },
@@ -47,7 +47,7 @@ window.TEMAS = [
   {
     id: "choque", titulo: "Choque e Sepse na Criança", sub: "Da suspeita à primeira hora; inclui anafilaxia",
     fontes: "Surviving Sepsis Campaign pediátrica 2026 · SBP Phoenix 2024 · SBP anafilaxia 2021 · AIDPI (MS) · NICE NG143 e NG29",
-    atualizado: "2026-10-19",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/choque/capa.jpg",
       caderno: { href: "resumos/choque/caderno.pdf", paginas: 13 },
