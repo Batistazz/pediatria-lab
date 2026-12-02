@@ -3,7 +3,7 @@ window.TEMAS = [
   {
     id: "ivas", titulo: "IVAS na Criança", sub: "Do resfriado ao estridor: otite, faringoamigdalite, sinusite, crupe e epiglotite",
     fontes: "AIDPI (MS) · SBP crupe · ABORL-CCF rinossinusites 2024 · AAP · Sociedade Canadense de Pediatria (crupe, 2026) · IDSA 2025",
-    atualizado: "2026-10-20",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/ivas/capa.jpg",
       caderno: { href: "resumos/ivas/caderno.pdf", paginas: 17 },
@@ -14,7 +14,7 @@ window.TEMAS = [
   {
     id: "bronquiolite", titulo: "Bronquiolite Viral Aguda", sub: "Do primeiro chiado à alta",
     fontes: "Ministério da Saúde 2026 · NICE NG9 · Diretriz australasiana 2025 · CVE-SP (nirsevimabe) 2026",
-    atualizado: "2026-10-19",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/bronquiolite/capa.jpg",
       caderno: { href: "resumos/bronquiolite/caderno.pdf", paginas: 16 },
@@ -25,7 +25,7 @@ window.TEMAS = [
   {
     id: "pneumonia", titulo: "Pneumonia Adquirida na Comunidade", sub: "Da taquipneia ao empiema",
     fontes: "SBP (PAC não complicada 2022; complicada 2024) · AIDPI (MS) · OMS 2024 · IDSA/PIDS 2026 · NICE NG250",
-    atualizado: "2026-10-19",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/pneumonia/capa.jpg",
       caderno: { href: "resumos/pneumonia/caderno.pdf", paginas: 15 },
@@ -58,7 +58,7 @@ window.TEMAS = [
   {
     id: "pcr", titulo: "Parada Cardiorrespiratória", sub: "Suporte básico e avançado de vida pediátrico",
     fontes: "SBC 2019 · ERC 2025 · RCUK 2025 · AHA 2025 SBV pediátrico",
-    atualizado: "2026-10-20",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/pcr/capa.jpg",
       caderno: { href: "resumos/pcr/caderno.pdf", paginas: 15 },
@@ -69,7 +69,7 @@ window.TEMAS = [
   {
     id: "atb", titulo: "Antibioticoterapia", sub: "Escolhas empíricas e doses nas infecções comuns",
     fontes: "MS Guia de Vigilância 2024 · NT 154/2024 · SBP ITU 2021 · OMS AWaRe 2022 e 2024",
-    atualizado: "2026-10-19",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/atb/capa.jpg",
       caderno: { href: "resumos/atb/caderno.pdf", paginas: 15 },
@@ -80,7 +80,7 @@ window.TEMAS = [
   {
     id: "ictericia", titulo: "Icterícia Neonatal", sub: "Da bilirrubina indireta à colestase: fototerapia, exsanguineotransfusão e atresia biliar",
     fontes: "SBP, manual de hiperbilirrubinemia indireta (2021) · NASPGHAN/ESPGHAN colestase (2017)",
-    atualizado: "2026-10-20",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/ictericia/capa.jpg",
       caderno: { href: "resumos/ictericia/caderno.pdf", paginas: 14 },
@@ -91,7 +91,7 @@ window.TEMAS = [
   {
     id: "reanimacao-neo", titulo: "Reanimação Neonatal", sub: "Sala de parto: ≥ 34 e < 34 semanas (SBP 2026)",
     fontes: "SBP 2026 (≥ 34 e < 34 semanas) · SBP 2022",
-    atualizado: "2026-10-19",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/reanimacao-neo/capa.jpg",
       caderno: { href: "resumos/reanimacao-neo/caderno.pdf", paginas: 14 },
@@ -102,7 +102,7 @@ window.TEMAS = [
   {
     id: "diarreia", titulo: "Diarreia Aguda e Desidratação", sub: "Planos A, B e C; disenteria, zinco e ondansetrona",
     fontes: "Cartaz do Ministério da Saúde (manejo do paciente com diarreia) · SBP 2023 · OMS 2024 · NICE",
-    atualizado: "2026-10-20",
+    atualizado: "2026-12-01",
     arquivos: {
       capa: "resumos/diarreia/capa.jpg",
       caderno: { href: "resumos/diarreia/caderno.pdf", paginas: 14 },
