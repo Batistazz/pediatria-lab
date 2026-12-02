@@ -344,7 +344,7 @@ window.QUESTOES = [
   "id": "prova-ped-2026-q21",
   "origem_site": "Prova do internato · 2026",
   "numero": 21,
-  "tema": "fora",
+  "tema": "abdome-agudo",
   "assunto": "aspiração de corpo estranho",
   "enunciado": "Menino de 2 anos apresenta início súbito de tosse intensa e dificuldade respiratória enquanto brincava com alimentos. Não havia sintomas prévios. Ao exame, apresenta redução unilateral do murmúrio vesicular e sibilância localizada. Qual diagnóstico deve ser prioritariamente considerado?",
   "alternativas": {
@@ -395,7 +395,7 @@ window.QUESTOES = [
   "id": "prova-ped-2026-q24",
   "origem_site": "Prova do internato · 2026",
   "numero": 24,
-  "tema": "fora",
+  "tema": "abdome-agudo",
   "assunto": "apendicite aguda",
   "enunciado": "Menino de 10 anos apresenta dor abdominal inicialmente periumbilical, que há 12 horas migrou para a fossa ilíaca direita. Evoluiu com anorexia, náuseas e febre baixa. Ao exame, apresenta dor à palpação profunda no quadrante inferior direito. Qual diagnóstico deve ser prioritariamente considerado?",
   "alternativas": {
@@ -412,7 +412,7 @@ window.QUESTOES = [
   "id": "prova-ped-2026-q25",
   "origem_site": "Prova do internato · 2026",
   "numero": 25,
-  "tema": "fora",
+  "tema": "abdome-agudo",
   "assunto": "invaginação intestinal",
   "enunciado": "Lactente de 7 meses apresenta dor abdominal paroxística há 6 horas, vômitos e prostração progressiva. Ao exame, está hipocorado, com massa palpável no abdome superior direito. Fezes em geleia de morango em fralda. Ultrassonografia demonstra estrutura intestinal em múltiplas camadas concêntricas. Qual a principal hipótese diagnóstica?",
   "alternativas": {

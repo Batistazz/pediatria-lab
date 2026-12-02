@@ -110,4 +110,15 @@ window.TEMAS = [
       cartao: { href: "resumos/diarreia/cartao.pdf", paginas: 1 },
     },
   },
+  {
+    id: "abdome-agudo", titulo: "Abdome Agudo na Criança", sub: "Apendicite, invaginação, piloro e volvo",
+    fontes: "WSES 2020 · Royal Children's Hospital Melbourne (2024–2026) · ACR 2020 · SBP corpo estranho 2025",
+    atualizado: "2026-12-01",
+    arquivos: {
+      capa: "resumos/abdome-agudo/capa.jpg",
+      caderno: { href: "resumos/abdome-agudo/caderno.pdf", paginas: 14 },
+      flash: { href: "resumos/abdome-agudo/flash.pdf", paginas: 2 },
+      cartao: { href: "resumos/abdome-agudo/cartao.pdf", paginas: 1 },
+    },
+  },
 ];

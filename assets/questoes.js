@@ -6,7 +6,7 @@ const CHAVE = "pedlab-questoes-v1";
 const TITULOS = Object.fromEntries((window.TEMAS || []).map((t) => [t.id, t]));
 const NOME_EXTRA = { fora: "Cirurgia pediátrica e outros" };
 const CURTO = { ivas: "IVAS", asma: "Asma", pneumonia: "Pneumonia", choque: "Choque", pcr: "PCR", fora: "Cirurgia e outros",
-  "reanimacao-neo": "Reanimação neonatal", bronquiolite: "Bronquiolite", ictericia: "Icterícia", diarreia: "Diarreia", atb: "Antibióticos" };
+  "reanimacao-neo": "Reanimação neonatal", bronquiolite: "Bronquiolite", ictericia: "Icterícia", diarreia: "Diarreia", atb: "Antibióticos", "abdome-agudo": "Abdome agudo" };
 const nomeTema = (id) => (TITULOS[id] ? TITULOS[id].titulo : NOME_EXTRA[id] || id);
 
 let respostas = {};
